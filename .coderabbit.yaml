@@ -1,0 +1,5 @@
+reviews:
+  profile: thorough
+  auto_approvals:
+    enabled: true
+    max_merge_risk: low
