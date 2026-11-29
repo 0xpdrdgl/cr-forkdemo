@@ -2,4 +2,5 @@ reviews:
   profile: thorough
   auto_approvals:
     enabled: true
+    allow_author_approval: true
     max_merge_risk: low
